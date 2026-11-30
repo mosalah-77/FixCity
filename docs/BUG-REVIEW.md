@@ -1,6 +1,6 @@
 # FixCity app review and repair evidence
 
-Review started 4 November 2026 on branch `codex/fixcity-demo`, from portfolio snapshot `5bcbc4f`. The app code and any new repairs must be distinguished from the original team's contribution. Findings below are open until a test or runtime check verifies the fix.
+Review started 4 November 2026 on branch `fixcity-demo`, from portfolio snapshot `5bcbc4f`. The app code and any new repairs must be distinguished from the original team's contribution. Findings below are open until a test or runtime check verifies the fix.
 
 Current release: 1.1.1, source `3720902`. The sections below are chronological; test counts and status descriptions in earlier entries describe those revisions. The [release record](RELEASE-VERIFICATION.md) summarizes the current version.
 
